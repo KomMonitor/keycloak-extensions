@@ -1,7 +1,7 @@
 # Pin base image version
-ARG KC_IMAGE_VERSION="26.8.3-0"
-# Digest of quay.io/keycloak/keycloak:26.8.3-0
-ARG KC_IMAGE_DIGEST="sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222"
+ARG KC_IMAGE_VERSION="26.8.4-0"
+# Digest of quay.io/keycloak/keycloak:26.8.4-0
+ARG KC_IMAGE_DIGEST="sha256:787cf57bff6f1b363a17e15bb87e08b9807159c67c22dc643cf794b740157504"
 # Keycloak features compiled into every DB target.
 ARG KC_FEATURES="admin-fine-grained-authz:v1,scripts,token-exchange:v1"
 
