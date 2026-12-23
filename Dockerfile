@@ -6,7 +6,7 @@ ARG KC_IMAGE_DIGEST="sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2
 ARG KC_FEATURES="admin-fine-grained-authz:v1,scripts,token-exchange:v1"
 
 # Compile custom provider JAR
-FROM maven:3.10.0-eclipse-temurin-27-alpine@sha256:ce0a51cd87844a4b197f1250c520d3cf18b19639dc2fce144de885dd1cf98a23 AS mvnbuilder
+FROM maven:3.10.2-eclipse-temurin-27-alpine@sha256:6fdeb96964873346e2e93372cd271dd7519251575add06a39b3a8d4268b2de44 AS mvnbuilder
 WORKDIR /build
 
 # Resolve and cache dependencies
